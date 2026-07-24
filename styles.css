@@ -1,0 +1,36 @@
+.steadyai-overlay {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  padding: 2px 0;
+  font-family: inherit;
+  font-size: inherit;
+  line-height: 1.6;
+}
+
+.steadyai-overlay .steadyai-status {
+  color: #f97316;
+  cursor: default;
+  user-select: none;
+}
+
+.steadyai-overlay .steadyai-toggle {
+  color: #a0a0a0;
+  cursor: pointer;
+  text-decoration: none;
+  user-select: none;
+  width: fit-content;
+}
+
+.steadyai-overlay .steadyai-toggle:hover {
+  color: #c0c0c0;
+}
+
+@media (prefers-color-scheme: dark) {
+  .steadyai-overlay .steadyai-toggle { color: #4a4a4a; }
+  .steadyai-overlay .steadyai-toggle:hover { color: #707070; }
+}
+
+.steadyai-hidden {
+  display: none !important;
+}
